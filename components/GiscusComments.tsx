@@ -9,7 +9,7 @@ export default function GiscusComments() {
 
   return (
     <Giscus
-      repo="ops-jaeha/jaehai-webpage"
+      repo="jaehai-lab/jaehai-webpage"
       repoId="R_kgDONGykxQ"
       category="Announcements"
       categoryId="DIC_kwDONGykxc4Crc1n"
