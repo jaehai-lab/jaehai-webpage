@@ -18,10 +18,10 @@ const socialLinksData = [
     darkSrc: '/assets/linkedin/linkedin-mark.png',
   },
   {
-    name: 'Email',
-    href: `mailto:${env.social_links[0].email}`,
-    lightSrc: '/assets/email/gmail.png',
-    darkSrc: '/assets/email/gmail.png',
+    name: 'Discord',
+    href: 'https://discord.gg/KAxSQuW8Sw',
+    lightSrc: '/assets/discord/discord.png',
+    darkSrc: '/assets/discord/discord.png',
   },
 ];
 

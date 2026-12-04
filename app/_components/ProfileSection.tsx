@@ -20,10 +20,10 @@ const socialLinks = [
     href: `https://www.linkedin.com/in/${env.social_links[1].linkedin_id}`,
   },
   {
-    lightSrc: '/assets/email/gmail.png',
-    darkSrc: '/assets/email/gmail.png',
-    alt: 'Email',
-    href: `mailto:${env.social_links[2].email}`,
+    lightSrc: '/assets/discord/discord.png',
+    darkSrc: '/assets/discord/discord.png',
+    alt: 'Discord',
+    href: 'https://discord.gg/KAxSQuW8Sw',
   },
 ];
 
