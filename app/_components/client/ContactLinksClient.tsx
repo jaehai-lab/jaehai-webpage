@@ -20,8 +20,8 @@ const socialLinksData = [
   {
     name: 'Discord',
     href: 'https://discord.gg/KAxSQuW8Sw',
-    lightSrc: '/assets/email/gmail.png',
-    darkSrc: '/assets/email/gmail.png',
+    lightSrc: '/assets/discord/discord.png',
+    darkSrc: '/assets/discord/discord.png',
   },
 ];
 
