@@ -22,8 +22,8 @@ const socialLinks = [
   {
     lightSrc: '/assets/email/gmail.png',
     darkSrc: '/assets/email/gmail.png',
-    alt: 'Email',
-    href: `mailto:${env.social_links[2].email}`,
+    alt: 'Discord',
+    href: 'https://discord.gg/KAxSQuW8Sw',
   },
 ];
 
