@@ -19,7 +19,7 @@ const socialLinksData = [
   },
   {
     name: 'Email',
-    href: `mailto:${env.social_links[0].email}`,
+    href: `mailto:${env.social_links[2].email}`,
     lightSrc: '/assets/email/gmail.png',
     darkSrc: '/assets/email/gmail.png',
   },
