@@ -39,7 +39,7 @@ export default async function Blog({ searchParams }: BlogProps) {
 
   return (
     <div className="container py-6 sm:py-8">
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-[220px_1fr_220px] lg:grid-cols-[260px_1fr_240px]">
+      <div className="profile-layout profile-layout-with-sidebar">
         {/* 좌측 사이드바 */}
         <aside>
           <div className="sticky top-[var(--sticky-top)]">

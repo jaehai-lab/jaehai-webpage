@@ -34,7 +34,7 @@ export default async function Resume() {
   if (!markdown) {
     return (
       <div className="container py-6 sm:py-8">
-        <div className="grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-[200px_minmax(0,1fr)] lg:grid-cols-[240px_minmax(0,1fr)]">
+        <div className="profile-layout">
           <aside>
             <div className="sticky top-[var(--sticky-top)]">
               <ProfileSection />
@@ -52,7 +52,7 @@ export default async function Resume() {
 
   return (
     <div className="container py-6 sm:py-8">
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-[220px_minmax(0,1fr)] lg:grid-cols-[260px_minmax(0,1fr)] xl:grid-cols-[280px_minmax(0,1fr)]">
+      <div className="profile-layout">
         <aside>
           <div className="sticky top-[var(--sticky-top)]">
             <ProfileSection />

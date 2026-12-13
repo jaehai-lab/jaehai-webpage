@@ -128,7 +128,7 @@ export default async function BlogPost({ params }: BlogPostProps) {
 
   return (
     <div className="container py-6 sm:py-8">
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-[220px_minmax(0,1fr)_220px] lg:grid-cols-[260px_minmax(0,1fr)_240px]">
+      <div className="profile-layout profile-layout-with-sidebar">
         <aside className="order-2 md:order-none">
           <div className="sticky top-[var(--sticky-top)]">
             <ProfileSection />

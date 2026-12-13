@@ -233,6 +233,31 @@
   }
 }
 
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .profile-layout {
+    --profile-column-width: 220px;
+    --page-sidebar-width: 220px;
+    grid-template-columns: var(--profile-column-width) minmax(0, 1fr);
+  }
+
+  .profile-layout-with-sidebar {
+    grid-template-columns: var(--profile-column-width) minmax(0, 1fr) var(--page-sidebar-width);
+  }
+}
+
+@media (min-width: 1024px) {
+  .profile-layout {
+    --profile-column-width: 260px;
+    --page-sidebar-width: 240px;
+  }
+}
+
 /* Notion 다단 컬럼 레이아웃 지원 */
 .notion-column-list {
   display: flex;

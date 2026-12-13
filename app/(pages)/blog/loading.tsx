@@ -2,8 +2,8 @@ import { Skeleton } from '@/components/ui/skeleton';
 
 export default function Loading() {
   return (
-    <div className="container py-8">
-      <div className="grid grid-cols-[240px_1fr_220px] gap-6">
+    <div className="container py-6 sm:py-8">
+      <div className="profile-layout profile-layout-with-sidebar">
         {/* 좌측 사이드바 스켈레톤 */}
         <aside className="space-y-4">
           {/* 프로필 섹션 스켈레톤 */}
@@ -22,7 +22,7 @@ export default function Loading() {
         </aside>
 
         {/* 메인 컨텐츠 스켈레톤 */}
-        <div className="space-y-8">
+        <div className="order-3 space-y-8 md:order-none">
           {/* 헤더 섹션 스켈레톤 */}
           <div className="flex items-center justify-between">
             <Skeleton className="h-10 w-32" />
@@ -49,7 +49,7 @@ export default function Loading() {
         </div>
 
         {/* 우측 사이드바 스켈레톤 */}
-        <aside className="space-y-6">
+        <aside className="order-1 space-y-6 md:order-none">
           <Skeleton className="h-10 w-full" />
           <div className="space-y-2">
             {Array.from({ length: 6 }).map((_, i) => (

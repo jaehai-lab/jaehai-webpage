@@ -20,8 +20,8 @@ export const metadata: Metadata = {
 
 export default function ContactPage() {
   return (
-    <div className="container max-w-lg py-6 sm:py-8">
-      <div className="grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-[200px_minmax(0,calc(72rem-240px))] lg:grid-cols-[240px_minmax(0,calc(72rem-240px))]">
+    <div className="container py-6 sm:py-8">
+      <div className="profile-layout">
         <aside className="order-2 md:order-none">
           <div className="sticky top-[var(--sticky-top)]">
             <ProfileSection />
