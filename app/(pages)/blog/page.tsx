@@ -14,8 +14,8 @@ import { Separator } from '@/components/ui/separator';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: env.title,
-  description: env.introduce_sidebar,
+  title: `Blog - ${env.title}`,
+  description: '이재하(Jaehai)가 인프라부터 ML까지 다루는 기술 블로그 글 목록',
   alternates: {
     canonical: '/blog',
   },

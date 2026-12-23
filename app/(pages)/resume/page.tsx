@@ -13,14 +13,14 @@ export async function generateMetadata(): Promise<Metadata> {
 
   return {
     title: `${pageTitle} - ${env.title}`,
-    description: `${env.user_name}의 이력서`,
+    description: `이재하(Jaehai) ${env.role}의 이력서`,
     publisher: env.user_name,
     alternates: {
       canonical: '/resume',
     },
     openGraph: {
       title: `${pageTitle} - ${env.title}`,
-      description: `${env.user_name}의 이력서`,
+      description: `이재하(Jaehai) ${env.role}의 이력서`,
       url: '/resume',
       type: 'website',
     },

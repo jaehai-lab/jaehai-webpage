@@ -6,13 +6,13 @@ import ProfileSection from '@/app/_components/ProfileSection';
 
 export const metadata: Metadata = {
   title: `Contact - ${env.title}`,
-  description: `${env.user_name}에게 연락하기`,
+  description: `이재하(Jaehai) ${env.role}에게 연락하기`,
   alternates: {
     canonical: '/contact',
   },
   openGraph: {
     title: `Contact - ${env.title}`,
-    description: `${env.user_name}에게 연락하기`,
+    description: `이재하(Jaehai) ${env.role}에게 연락하기`,
     url: '/contact',
     type: 'website',
   },
